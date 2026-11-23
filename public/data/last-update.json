@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-16T10:30:43.677Z",
+  "timestamp": "2026-11-23T11:42:33.151Z",
   "dryRun": false,
   "results": {
     "shelters": {
@@ -9,14 +9,14 @@
     },
     "airRaid": {
       "added": 0,
-      "updated": 471,
+      "updated": 625,
       "failed": 10,
       "total": 77688
     },
     "medical": {
-      "total": 17281,
-      "added": 20,
-      "removed": 9
+      "total": 0,
+      "added": 0,
+      "removed": 17281
     },
     "aed": {
       "total": 0,
